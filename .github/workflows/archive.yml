@@ -4,8 +4,8 @@ name: Archive stories
 # The site reads the archive straight from the repo; vercel.json skips
 # rebuilding the site for data-only commits.
 on:
-  # Scheduled runs turned off (site paused). Run manually from the Actions tab,
-  # or put the schedule back to turn automation on again.
+  schedule:
+    - cron: "17 */3 * * *" # every 3 hours (kept low to save Actions minutes)
   workflow_dispatch:
 
 permissions:

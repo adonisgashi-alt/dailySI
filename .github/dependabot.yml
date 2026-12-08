@@ -7,9 +7,8 @@ updates:
     directory: /
     target-branch: main
     schedule:
-      interval: weekly
-      day: monday
-    open-pull-requests-limit: 0 # paused with the site
+      interval: monthly
+    open-pull-requests-limit: 1
     groups:
       minor-and-patch:
         update-types: [minor, patch]
@@ -21,7 +20,7 @@ updates:
     target-branch: main
     schedule:
       interval: monthly
-    open-pull-requests-limit: 0 # paused with the site
+    open-pull-requests-limit: 1
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]

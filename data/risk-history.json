@@ -1190,5 +1190,187 @@
    "scoredByAI": 9,
    "computedAt": 1792540800000
   }
+ },
+ {
+  "date": "2026-12-09",
+  "replacement": {
+   "meter": "replacement",
+   "index": 59,
+   "level": "Elevated",
+   "raw": 55,
+   "news": 47,
+   "anchor": {
+    "index": 62,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.833,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-11-13"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.01,
+      "index": 52,
+      "source": "Epoch AI notable models from companies; 57 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-25"
+     }
+    ]
+   },
+   "pressure": 15.6,
+   "relief": 25.9,
+   "drivers": [
+    {
+     "label": "Regulation & oversight",
+     "delta": -7.173132856521264,
+     "storyId": "wjs2a51z0vk6",
+     "headline": "Anthropic Bans Using Claude To Break Widely Used Cryptography"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -6.138035872492031,
+     "storyId": "1ng4j6e8zgk7",
+     "headline": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.8971701515681065,
+     "storyId": "15e4htz1kq68",
+     "headline": "Microsoft President Urges Congress to Pass AI Safety Law by 2027, Warns Models Are Slipping Beyond Control"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.454968129140617,
+     "storyId": "na1te9zktd6j",
+     "headline": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.216642256839629,
+     "storyId": "vd0j0s1c9yme",
+     "headline": "California state lawmakers introduce 2027 AI safety bills"
+    }
+   ],
+   "components": [
+    {
+     "label": "Regulation & oversight",
+     "value": -16.3
+    },
+    {
+     "label": "Autonomous agents",
+     "value": 10.1
+    },
+    {
+     "label": "Safety measures",
+     "value": -9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.2
+    },
+    {
+     "label": "Worker pushback",
+     "value": -0.6
+    },
+    {
+     "label": "Automation",
+     "value": 0.2
+    },
+    {
+     "label": "Physical automation",
+     "value": 0.1
+    }
+   ],
+   "basedOn": 23,
+   "scoredByAI": 0,
+   "computedAt": 1796774400000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 33,
+   "level": "Guarded",
+   "raw": 30,
+   "news": 29,
+   "anchor": {
+    "index": 30,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.01,
+      "index": 30,
+      "source": "Epoch AI notable models from companies; 57 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-25"
+     }
+    ]
+   },
+   "pressure": 11.3,
+   "relief": 12.9,
+   "drivers": [
+    {
+     "label": "Capability limits",
+     "delta": -3.0690179362460155,
+     "storyId": "1ng4j6e8zgk7",
+     "headline": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.8971701515681065,
+     "storyId": "15e4htz1kq68",
+     "headline": "Microsoft President Urges Congress to Pass AI Safety Law by 2027, Warns Models Are Slipping Beyond Control"
+    },
+    {
+     "label": "Existential warnings",
+     "delta": 2.446126983173061,
+     "storyId": "1fjfxekhyva2",
+     "headline": "World on borrowed time with AI safety, Microsoft warns"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.216642256839629,
+     "storyId": "vd0j0s1c9yme",
+     "headline": "California state lawmakers introduce 2027 AI safety bills"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 1.9820333472304732,
+     "storyId": "ys642b1jr3ya",
+     "headline": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue"
+    }
+   ],
+   "components": [
+    {
+     "label": "Regulation & compute governance",
+     "value": -7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 6.9
+    },
+    {
+     "label": "Capability limits",
+     "value": -3.1
+    },
+    {
+     "label": "Existential warnings",
+     "value": 2.4
+    },
+    {
+     "label": "Loss of control",
+     "value": 2
+    },
+    {
+     "label": "Safety testing",
+     "value": -1.8
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.1
+    }
+   ],
+   "basedOn": 15,
+   "scoredByAI": 0,
+   "computedAt": 1796774400000
+  }
  }
 ]

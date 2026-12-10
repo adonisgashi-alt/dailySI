@@ -27,7 +27,15 @@ if (res?.ok) {
   const up = ed.feeds.filter((f) => f.ok).length;
   if (ed.stories.length < 3) problems.push(`Only ${ed.stories.length} confirmed stories on the site (expected 3+).`);
   if (up < ed.feeds.length / 2) problems.push(`Only ${up} of ${ed.feeds.length} feeds are online: offline are ${ed.feeds.filter((f) => !f.ok).map((f) => f.outlet).join(", ")}.`);
-  if (hoursSince(Date.parse(ed.generatedAt)) > 2) problems.push(`The edition has not refreshed since ${ed.generatedAt}.`);
+  // With few visitors the page is only rebuilt when someone asks for it: a stale
+  // copy is served once and refreshed behind it. Ask again before calling it stuck.
+  let generatedAt = ed.generatedAt;
+  if (hoursSince(Date.parse(generatedAt)) > 2) {
+    await new Promise((r) => setTimeout(r, 45_000));
+    const again = await get("/api/news");
+    if (again?.ok) generatedAt = ((await again.json()) as { generatedAt: string }).generatedAt;
+  }
+  if (hoursSince(Date.parse(generatedAt)) > 2) problems.push(`The edition has not refreshed since ${generatedAt}.`);
   if (hoursSince(Date.parse(ed.meters.date + "T00:00:00Z")) > 30) problems.push(`Risk meters are stuck on ${ed.meters.date}.`);
 }
 

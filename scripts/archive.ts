@@ -10,6 +10,8 @@ import { buildStories, toArchived } from "../lib/edition.ts";
 import { fileStories, dayIndex, type ArchiveState } from "../lib/archive-file.ts";
 import { shardOf, type ArchiveDay, type DayEntry } from "../lib/archive.ts";
 import { utcDate } from "../lib/risk.ts";
+import { storyPath } from "../lib/slug.ts";
+import { SITE } from "../lib/site.ts";
 
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..", "data", "archive");
@@ -41,7 +43,9 @@ for (let i = 0; i < 10; i++) {
   state.days.set(d, loadDay(d));
 }
 
+const known = new Set(Object.keys(ids));
 const changed = fileStories(state, stories.map(toArchived), loadDay);
+const fresh = stories.filter((s) => !known.has(s.id));
 
 // No AI: stories keep the publishers' text and automatic pictures. Write-ups,
 // pictures and risk verdicts made earlier by the AI desk stay in the archive.
@@ -58,3 +62,23 @@ const existing: DayEntry[] = existsSync(indexFile) ? JSON.parse(readFileSync(ind
 await writeFile(indexFile, JSON.stringify(dayIndex(existing, state.days), null, 0) + "\n");
 
 console.log(`${items.length} reports, ${stories.length} confirmed stories; updated ${changed.size} day file(s): ${[...changed].join(", ") || "none"}`);
+
+// Tell search engines about new stories right away (IndexNow: Bing, Yandex,
+// Seznam, Naver; Bing also feeds ChatGPT and Copilot search). Free, no account.
+// The key is public by design and is served at /b2c2f2f69bff0c4423f8e68b3179e0df.txt.
+const INDEXNOW_KEY = "b2c2f2f69bff0c4423f8e68b3179e0df";
+if (fresh.length) {
+  const host = new URL(SITE.url).host;
+  const urlList = [SITE.url + "/", ...fresh.slice(0, 100).map((s) => SITE.url + storyPath(s))];
+  try {
+    const res = await fetch("https://api.indexnow.org/indexnow", {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({ host, key: INDEXNOW_KEY, keyLocation: `${SITE.url}/${INDEXNOW_KEY}.txt`, urlList }),
+      signal: AbortSignal.timeout(15000),
+    });
+    console.log(`IndexNow: ${res.status} for ${urlList.length} URL(s)`);
+  } catch (e) {
+    console.log(`IndexNow failed: ${(e as Error).message}`);
+  }
+}

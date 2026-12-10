@@ -1372,5 +1372,179 @@
    "scoredByAI": 0,
    "computedAt": 1796774400000
   }
+ },
+ {
+  "date": "2026-12-10",
+  "replacement": {
+   "meter": "replacement",
+   "index": 59,
+   "level": "Elevated",
+   "raw": 59,
+   "news": 55,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.833,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-11-13"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.02,
+      "index": 53,
+      "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-26"
+     }
+    ]
+   },
+   "pressure": 14.8,
+   "relief": 9.6,
+   "drivers": [
+    {
+     "label": "Regulation & oversight",
+     "delta": -3.243264364183216,
+     "storyId": "9plep4ci4kw0",
+     "headline": "Brad Smith Urges Congress to Pass AI Safety Law by Mid-2027, With Power to Halt Releases: 19 outlets compared"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.4579534109590275,
+     "storyId": "bls2s01jbu3q",
+     "headline": "Britain probes Meta over access for rival AI agents on WhatsApp"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.447958488839048,
+     "storyId": "v5bhy61ldwcx",
+     "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.916337283102423,
+     "storyId": "r3pnby3ybduq",
+     "headline": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.7896786336287396,
+     "storyId": "t2szjg1uj84c",
+     "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 10.2
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -6.3
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.5
+    },
+    {
+     "label": "Safety measures",
+     "value": -2.8
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.5
+    },
+    {
+     "label": "Automation",
+     "value": 0.1
+    }
+   ],
+   "basedOn": 20,
+   "scoredByAI": 0,
+   "computedAt": 1796860800000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 30,
+   "level": "Guarded",
+   "raw": 29,
+   "news": 27,
+   "anchor": {
+    "index": 31,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.02,
+      "index": 31,
+      "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-26"
+     }
+    ]
+   },
+   "pressure": 5.7,
+   "relief": 10.9,
+   "drivers": [
+    {
+     "label": "Regulation & compute governance",
+     "delta": -6.486528728366432,
+     "storyId": "9plep4ci4kw0",
+     "headline": "Brad Smith Urges Congress to Pass AI Safety Law by Mid-2027, With Power to Halt Releases: 19 outlets compared"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -1.5344283945589892,
+     "storyId": "1qmcfn319ezu",
+     "headline": "Elissa Slotkin Demands Curbs on Frontier AI, Data Centers and Advanced Chip Exports to China: ‘I’m Callin"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.275297848043059,
+     "storyId": "ybuq0s1jx9mq",
+     "headline": "DeepMind’s Shane Legg puts 70% odds on minimal AGI by 2028"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -1.229774439195014,
+     "storyId": "gokx9i1uoi2l",
+     "headline": "Ex-Anthropic researcher’s Mirendil wants every scientist to have a frontier AI lab"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 1.1452502912213758,
+     "storyId": "1vp75m41ijpy",
+     "headline": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI"
+    }
+   ],
+   "components": [
+    {
+     "label": "Regulation & compute governance",
+     "value": -6.5
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.5
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.3
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.5
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.1
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.5
+    }
+   ],
+   "basedOn": 11,
+   "scoredByAI": 0,
+   "computedAt": 1796860800000
+  }
  }
 ]

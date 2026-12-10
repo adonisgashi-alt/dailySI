@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796814045567,
+ "updatedAt": 1796912126543,
  "anchors": {
   "replacement": {
-   "index": 62,
+   "index": 63,
    "parts": [
     {
      "label": "Job postings in AI-exposed work",
@@ -13,22 +13,22 @@
     },
     {
      "label": "Pace of AI model releases",
-     "value": 1.01,
-     "index": 52,
-     "source": "Epoch AI notable models from companies; 57 in the last 180 days vs 115 in the year before",
-     "asOf": "2026-11-25"
+     "value": 1.02,
+     "index": 53,
+     "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+     "asOf": "2026-11-26"
     }
    ]
   },
   "extinction": {
-   "index": 30,
+   "index": 31,
    "parts": [
     {
      "label": "Pace of AI model releases",
-     "value": 1.01,
-     "index": 30,
-     "source": "Epoch AI notable models from companies; 57 in the last 180 days vs 115 in the year before",
-     "asOf": "2026-11-25"
+     "value": 1.02,
+     "index": 31,
+     "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+     "asOf": "2026-11-26"
     }
    ]
   }
@@ -271,6 +271,19 @@
   "adb7f88e-3dcf-5bb0-92e1-e63b3a1cbedf": 1796256000000,
   "ea8073c9-816b-53e6-b726-457eeec2fc7d": 1796256000000,
   "db4932b1-8a51-5784-a145-b803318349ec": 1796256000000,
-  "01917028-0f91-52ed-a86a-b3218d513995": 1796256000000
+  "01917028-0f91-52ed-a86a-b3218d513995": 1796256000000,
+  "4430c269-c222-5b9b-a798-c0a98cb33b73": 1796688000000,
+  "6ba7891a-fb3b-519e-a82d-600e30505566": 1796688000000,
+  "949d0b34-280a-5de0-955c-d979d19bd1bf": 1796688000000,
+  "35c9a388-cf5c-54c4-9715-291460c79a34": 1796688000000,
+  "35a48a45-8830-5e62-af6f-532f0b23da6c": 1796688000000,
+  "3b197072-203f-590e-80fd-94c95be1435e": 1796688000000,
+  "3dc7d800-389e-548d-9db6-90322037b871": 1796688000000,
+  "7004f911-d78d-5eae-8208-013a07ac5295": 1796688000000,
+  "1af53a9e-6866-5b1b-b5f7-8124231aed4a": 1796688000000,
+  "36f0c11b-1d78-578e-9ad1-2b1ebbddd82e": 1796688000000,
+  "f40dc7b8-76de-5d06-a856-6e5c159aae05": 1796688000000,
+  "f3a73f13-a9aa-597b-b5de-00e93aaff9ef": 1796688000000,
+  "ae464745-6c24-5e9e-a716-8c51eca10bd2": 1796688000000
  }
 }

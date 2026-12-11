@@ -1546,5 +1546,175 @@
    "scoredByAI": 0,
    "computedAt": 1796860800000
   }
+ },
+ {
+  "date": "2026-12-11",
+  "replacement": {
+   "meter": "replacement",
+   "index": 60,
+   "level": "Elevated",
+   "raw": 60,
+   "news": 58,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.833,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-11-13"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.02,
+      "index": 53,
+      "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-27"
+     }
+    ]
+   },
+   "pressure": 12.8,
+   "relief": 5.4,
+   "drivers": [
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.3013391639438954,
+     "storyId": "1dtkmd01ce51",
+     "headline": "UK AISI Drafts Three Frontier AI Technical Best Practices Covering Monitoring, R&D Transparency and Risk Documentation"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.9656001991115082,
+     "storyId": "nvtc95w9h9mv",
+     "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.9307861916403457,
+     "storyId": "ukyni0ek4ju0",
+     "headline": "AI agents running on supercomputer dramatically accelerate the design of next-generation chips"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -1.6332014847251104,
+     "storyId": "18npwz8cm4ej",
+     "headline": "Microsoft President Brad Smith Calls for Legislation to Contain Frontier AI, Singles Out Australia to Lead Global Regulation Push"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.4751342939776657,
+     "storyId": "1ad1rbv13o6l",
+     "headline": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle"
+    }
+   ],
+   "components": [
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.4
+    },
+    {
+     "label": "Autonomous agents",
+     "value": 5
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -3.9
+    },
+    {
+     "label": "Physical automation",
+     "value": 2.5
+    },
+    {
+     "label": "Safety measures",
+     "value": -1
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.4
+    }
+   ],
+   "basedOn": 14,
+   "scoredByAI": 0,
+   "computedAt": 1796947200000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 31,
+   "level": "Guarded",
+   "raw": 31,
+   "news": 32,
+   "anchor": {
+    "index": 31,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.02,
+      "index": 31,
+      "source": "Epoch AI notable models from companies; 58 in the last 180 days vs 115 in the year before",
+      "asOf": "2026-11-27"
+     }
+    ]
+   },
+   "pressure": 5.4,
+   "relief": 4.3,
+   "drivers": [
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.9656001991115082,
+     "storyId": "nvtc95w9h9mv",
+     "headline": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.6332014847251104,
+     "storyId": "18npwz8cm4ej",
+     "headline": "Microsoft President Brad Smith Calls for Legislation to Contain Frontier AI, Singles Out Australia to Lead Global Regulation Push"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -1.1939939954626695,
+     "storyId": "hmmhdp13mkaf",
+     "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.1810575254223397,
+     "storyId": "tclhlm1hpxfd",
+     "headline": "Did Shane Legg Put 70% on Minimal AGI by 2028? Checked"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.1794577012598029,
+     "storyId": "x3fipz1di7o3",
+     "headline": "AGI Jun 2027 18.000 put (AGI270617P00018000) interactive stock chart"
+    }
+   ],
+   "components": [
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.4
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -1.6
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.2
+    },
+    {
+     "label": "Safety testing",
+     "value": -1
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.4
+    }
+   ],
+   "basedOn": 8,
+   "scoredByAI": 0,
+   "computedAt": 1796947200000
+  }
  }
 ]

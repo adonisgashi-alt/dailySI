@@ -1886,5 +1886,191 @@
    "scoredByAI": 0,
    "computedAt": 1797033600000
   }
+ },
+ {
+  "date": "2026-12-13",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 63,
+   "anchor": {
+    "index": 61,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.83,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-04"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.92,
+      "index": 50,
+      "source": "Epoch AI notable models from companies; 54 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-11-29"
+     }
+    ]
+   },
+   "pressure": 27.2,
+   "relief": 5.4,
+   "drivers": [
+    {
+     "label": "AGI / ASI progress",
+     "delta": 3.8865725628948478,
+     "storyId": "2udeon13fcl0",
+     "headline": "OpenAI launches new flagship model GPT-6.3 Astra"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.8668285336291826,
+     "storyId": "uov1zvll4r7h",
+     "headline": "Meta Superintelligence Labs introduces PSIVal to test personal AI agents over simulated months"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.8093483890743682,
+     "storyId": "17wkw5l1qj08",
+     "headline": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+    },
+    {
+     "label": "Automation",
+     "delta": 2.431816406485727,
+     "storyId": "1scd4cl1hm9x",
+     "headline": "Anthropic Warns ‘Catastrophic’ AI Risks Have Grown"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -2.203394749919045,
+     "storyId": "1rn40hv3l2e7",
+     "headline": "White House reportedly weighs $200M industry-funded AI safety institute"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 16.2
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 8.2
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -3
+    },
+    {
+     "label": "Automation",
+     "value": 2.4
+    },
+    {
+     "label": "Safety measures",
+     "value": -2.2
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.4
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.2
+    }
+   ],
+   "basedOn": 23,
+   "scoredByAI": 0,
+   "computedAt": 1797120000000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 35,
+   "level": "Guarded",
+   "raw": 35,
+   "news": 42,
+   "anchor": {
+    "index": 28,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.92,
+      "index": 28,
+      "source": "Epoch AI notable models from companies; 54 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-11-29"
+     }
+    ]
+   },
+   "pressure": 21.1,
+   "relief": 7.3,
+   "drivers": [
+    {
+     "label": "Weapons capability",
+     "delta": 3.7457978520991575,
+     "storyId": "17wkw5l1qj08",
+     "headline": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+    },
+    {
+     "label": "Existential warnings",
+     "delta": 3.242421875314302,
+     "storyId": "1scd4cl1hm9x",
+     "headline": "Anthropic Warns ‘Catastrophic’ AI Risks Have Grown"
+    },
+    {
+     "label": "Existential warnings",
+     "delta": 3.102502114870284,
+     "storyId": "mmxng184xqdb",
+     "headline": "Anthropic raises its catastrophic AI risk assessment from low to \"uncertain\""
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 2.591048375263232,
+     "storyId": "2udeon13fcl0",
+     "headline": "OpenAI launches new flagship model GPT-6.3 Astra"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 2.4043650914495376,
+     "storyId": "d4gbsg1895ov",
+     "headline": "Brockman Says OpenAI Would Rather Never Build Superintelligence Than Lose Control, as 2027 IPO Clock Ticks"
+    }
+   ],
+   "components": [
+    {
+     "label": "AGI / ASI progress",
+     "value": 7.3
+    },
+    {
+     "label": "Existential warnings",
+     "value": 6.3
+    },
+    {
+     "label": "Weapons capability",
+     "value": 3.7
+    },
+    {
+     "label": "Loss of control",
+     "value": 2.4
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.2
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -2.1
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.8
+    },
+    {
+     "label": "Safety team departures",
+     "value": 1.3
+    }
+   ],
+   "basedOn": 16,
+   "scoredByAI": 0,
+   "computedAt": 1797120000000
+  }
  }
 ]

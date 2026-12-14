@@ -2072,5 +2072,171 @@
    "scoredByAI": 0,
    "computedAt": 1797120000000
   }
+ },
+ {
+  "date": "2026-12-14",
+  "replacement": {
+   "meter": "replacement",
+   "index": 60,
+   "level": "Elevated",
+   "raw": 60,
+   "news": 60,
+   "anchor": {
+    "index": 61,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.83,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-04"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.9,
+      "index": 49,
+      "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 120 in the year before",
+      "asOf": "2026-11-30"
+     }
+    ]
+   },
+   "pressure": 12.3,
+   "relief": 3.5,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 2.5106566555812,
+     "storyId": "7rr6w6183hke",
+     "headline": "AI agents beginning to communicate with each other in language humans don’t understand: Microsoft exec"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.699173199171375,
+     "storyId": "upzwan1tvpi9",
+     "headline": "AI agents are inventing their own languages. Should humans worry?"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.6777355882060192,
+     "storyId": "1c9qr51ux9kk",
+     "headline": "MiniMax’s Finance Last Exam finds frontier AI agents score below 40 on real finance work"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.5893247239126886,
+     "storyId": "1rhl6j52d76e",
+     "headline": "PSIVal: Measuring Personal Superintelligence Over Long Horizons"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -1.2368004361119664,
+     "storyId": "112knlv1k8ti",
+     "headline": "UK AI Security Institute publishes draft frontier AI safety guidelines ahead of G20"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 8.9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.4
+    },
+    {
+     "label": "Safety measures",
+     "value": -2.2
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -1.2
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 14,
+   "scoredByAI": 0,
+   "computedAt": 1797206400000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 32,
+   "level": "Guarded",
+   "raw": 27,
+   "news": 27,
+   "anchor": {
+    "index": 27,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.9,
+      "index": 27,
+      "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 120 in the year before",
+      "asOf": "2026-11-30"
+     }
+    ]
+   },
+   "pressure": 4.1,
+   "relief": 8.6,
+   "drivers": [
+    {
+     "label": "International coordination",
+     "delta": -3.2523077142073156,
+     "storyId": "17n60q41qz0q",
+     "headline": "Britain’s Burnham to push for global AI safety agreement at G20 summit"
+    },
+    {
+     "label": "International coordination",
+     "delta": -3.092001090279916,
+     "storyId": "112knlv1k8ti",
+     "headline": "UK AI Security Institute publishes draft frontier AI safety guidelines ahead of G20"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.203087305753543,
+     "storyId": "vlpwezkvw4hj",
+     "headline": "Elon Musk Sees Nearly 100% Chance of Artificial Superintelligence Before 2028; Serenity Cites Resource Constraints"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.2025696253667475,
+     "storyId": "13ru0eo1om2v",
+     "headline": "OpenAI and Anthropic: Calls for Stronger AI Regulation"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.166830231872369,
+     "storyId": "wg629p3g7nl",
+     "headline": "Anthropic CEO floats merging AI labs as one option in superintelligence race"
+    }
+   ],
+   "components": [
+    {
+     "label": "International coordination",
+     "value": -6.3
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.1
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -1.2
+    },
+    {
+     "label": "Safety testing",
+     "value": -1
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 9,
+   "scoredByAI": 0,
+   "computedAt": 1797206400000
+  }
  }
 ]

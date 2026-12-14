@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797167237668,
+ "updatedAt": 1797256146484,
  "anchors": {
   "replacement": {
    "index": 61,
@@ -13,22 +13,22 @@
     },
     {
      "label": "Pace of AI model releases",
-     "value": 0.92,
-     "index": 50,
-     "source": "Epoch AI notable models from companies; 54 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-11-29"
+     "value": 0.9,
+     "index": 49,
+     "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 120 in the year before",
+     "asOf": "2026-11-30"
     }
    ]
   },
   "extinction": {
-   "index": 28,
+   "index": 27,
    "parts": [
     {
      "label": "Pace of AI model releases",
-     "value": 0.92,
-     "index": 28,
-     "source": "Epoch AI notable models from companies; 54 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-11-29"
+     "value": 0.9,
+     "index": 27,
+     "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 120 in the year before",
+     "asOf": "2026-11-30"
     }
    ]
   }
@@ -313,6 +313,23 @@
   "2613fc2a-2a85-5e53-91ae-459054883a1f": 1796860800000,
   "6c1bbc31-c70a-53a3-a0b9-87109c892d62": 1796860800000,
   "5403dac0-98c1-5dd7-94a1-fd76ccd5cb55": 1796774400000,
-  "59fa104e-da8e-5e5a-8198-07a7c0376642": 1796774400000
+  "59fa104e-da8e-5e5a-8198-07a7c0376642": 1796774400000,
+  "ec710f09-75b8-58f8-995f-4222d16ee93b": 1797120000000,
+  "538827c7-7467-5fb7-9061-42b083963936": 1797120000000,
+  "2cb1d9f4-89b5-5845-9aef-151530e1bf3c": 1797120000000,
+  "024da6b7-5524-56b1-8c83-c3cca1f112f1": 1797120000000,
+  "45a703a9-ae78-5d44-be97-e5fbde7c237f": 1797120000000,
+  "1f64b535-4152-5fbb-a828-e707eb0dc1c4": 1797120000000,
+  "82395fdc-9197-5ce9-9031-86d10bda8563": 1797120000000,
+  "4608cab5-fb9d-537a-950f-b96cbce32bae": 1797120000000,
+  "e0cb4b8e-f4c7-572f-993b-8345ba977dac": 1797120000000,
+  "c5ebf739-5262-58cc-9b4d-d7c1f501fbad": 1797120000000,
+  "5dae5799-d054-52da-ab93-54b65f8d053f": 1797120000000,
+  "9a604ba5-e710-59cb-a081-a07514dd8212": 1797120000000,
+  "3b1d7d02-a860-57ee-81d9-7c4003d79b53": 1797120000000,
+  "19afbfe7-dcd3-5b6b-a3bc-2bb04daba8b2": 1797120000000,
+  "8b53f6f3-f9b7-51a4-8524-f25ac56af77c": 1797120000000,
+  "9fbb1303-8426-5b18-88ed-d90778feca06": 1797120000000,
+  "7ad16871-3b47-5f69-8dab-d9544a2804af": 1797120000000
  }
 }

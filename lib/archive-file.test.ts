@@ -55,3 +55,13 @@ test("a wrongly merged archived story is split when the desk separates the event
   assert.equal(fbi.editorial, undefined);
   assert.equal(suit.reports.length, 3);
 });
+
+test("a story keeps its first URL words when its headline changes", async () => {
+  const { storyPath } = await import("./slug.ts");
+  const state: ArchiveState = { days: new Map(), ids: {} };
+  fileStories(state, [story("abc123", ["https://a/1", "https://b/1"], { headline: "Anthropic pitches Congress its own AI bill" })], empty);
+  fileStories(state, [story("abc123", ["https://a/1", "https://b/1", "https://c/1"], { headline: "Leaked AI safety bill from Anthropic" })], empty);
+  const s = state.days.get("2026-10-15")!.stories[0];
+  assert.equal(s.headline, "Leaked AI safety bill from Anthropic");
+  assert.equal(storyPath(s), "/story/anthropic-pitches-congress-its-own-ai-bill-abc123");
+});

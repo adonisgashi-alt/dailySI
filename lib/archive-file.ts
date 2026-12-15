@@ -3,6 +3,7 @@
 
 import type { ArchiveDay, ArchivedStory, DayEntry } from "./archive.ts";
 import { utcDate } from "./risk.ts";
+import { slugify } from "./slug.ts";
 
 export type ArchiveState = {
   days: Map<string, ArchiveDay>; // loaded day files
@@ -22,6 +23,8 @@ function merge(old: ArchivedStory, s: ArchivedStory): ArchivedStory {
     aliases: aliases.size ? [...aliases] : undefined,
     // The newest edit wins for text, verification and picture.
     headline: s.headline || old.headline,
+    // The address stays the one the story was first published under.
+    slug: old.slug ?? slugify(old.headline),
     summary: s.summary || old.summary,
     section: s.section,
     status: old.status === "confirmed" || s.status === "confirmed" ? "confirmed" : s.status,
@@ -72,7 +75,7 @@ export function fileStories(state: ArchiveState, stories: ArchivedStory[], loadD
     }
     if (!found) {
       date = utcDate(s.firstSeen);
-      day(date).stories.push({ ...s, reports: [...s.reports].sort((a, b) => b.publishedAt - a.publishedAt).slice(0, MAX_REPORTS) });
+      day(date).stories.push({ ...s, slug: s.slug ?? slugify(s.headline), reports: [...s.reports].sort((a, b) => b.publishedAt - a.publishedAt).slice(0, MAX_REPORTS) });
     } else {
       const file = day(date!);
       const mine = new Set([found.id, ...(found.aliases ?? []), s.id]);

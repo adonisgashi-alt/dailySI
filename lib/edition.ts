@@ -7,7 +7,7 @@ import { artFor, type Art } from "./images.ts";
 import { sectionFor, type Section } from "./sections.ts";
 import type { ArchivedStory, Editorial } from "./archive.ts";
 
-export type EditionStory = Story & { art: Art; section: Section; editorial?: Editorial };
+export type EditionStory = Story & { art: Art; section: Section; editorial?: Editorial; slug?: string };
 
 export async function buildStories(items: RawItem[], now: number, limit = 60) {
   const desk = editDesk(items, now);
@@ -25,6 +25,7 @@ export function toArchived(s: EditionStory): ArchivedStory {
   return {
     id: s.id,
     headline: s.headline,
+    slug: s.slug,
     summary: s.summary,
     section: s.section.slug,
     status: s.status,

@@ -11,6 +11,7 @@
 import type { Art } from "./images.ts";
 import type { DailyReading } from "./daily.ts";
 import type { Status } from "./desk.ts";
+import { slugify } from "./slug.ts";
 import type { Anchor, MeterId, RiskScores } from "./risk.ts";
 
 export type ArchivedReport = { title: string; link: string; outlet: string; publishedAt: number; summary: string; primary: boolean };
@@ -31,6 +32,7 @@ export type ArchivedStory = {
   id: string;
   aliases?: string[]; // earlier ids of the same story
   headline: string;
+  slug?: string; // URL words, fixed when first filed (lib/slug.ts)
   summary: string;
   section: string; // section slug
   status: Status;
@@ -89,6 +91,7 @@ export async function getRecentDesk(days = 8) {
   const editorials = new Map<string, Editorial>();
   const pictures = new Map<string, Art>();
   const scores = new Map<string, RiskScores>();
+  const slugs = new Map<string, string>();
   const files = await Promise.all((await getArchiveDays()).slice(0, days).map((d) => getArchiveDay(d.date)));
   for (const f of files)
     for (const s of f?.stories ?? [])
@@ -96,8 +99,9 @@ export async function getRecentDesk(days = 8) {
         if (s.editorial) editorials.set(id, s.editorial);
         if (s.art?.picked) pictures.set(id, s.art);
         if (s.risk) scores.set(id, s.risk);
+        slugs.set(id, s.slug ?? slugify(s.headline));
       }
-  return { editorials, pictures, scores };
+  return { editorials, pictures, scores, slugs };
 }
 
 export async function findArchived(id: string): Promise<ArchivedStory | null> {

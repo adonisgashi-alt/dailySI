@@ -63,10 +63,11 @@ export const getEdition = cache(async (): Promise<Edition> => {
 
   // Original write-ups, checked pictures and risk verdicts from the AI desks live in
   // the archive (the last ~8 days cover the wire).
-  const [{ editorials, pictures, scores }, indicators] = await Promise.all([getRecentDesk(), getIndicators()]);
+  const [{ editorials, pictures, scores, slugs }, indicators] = await Promise.all([getRecentDesk(), getIndicators()]);
   for (const s of stories) {
     s.editorial = editorials.get(s.id);
     s.art = pictures.get(s.id) ?? s.art;
+    s.slug = slugs.get(s.id);
   }
 
   const feeds = new Map<string, FeedStatus>();

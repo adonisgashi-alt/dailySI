@@ -2238,5 +2238,149 @@
    "scoredByAI": 0,
    "computedAt": 1797206400000
   }
+ },
+ {
+  "date": "2026-12-15",
+  "replacement": {
+   "meter": "replacement",
+   "index": 61,
+   "level": "Elevated",
+   "raw": 61,
+   "news": 61,
+   "anchor": {
+    "index": 60,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.83,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-04"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.87,
+      "index": 48,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 121 in the year before",
+      "asOf": "2026-12-01"
+     }
+    ]
+   },
+   "pressure": 7.9,
+   "relief": 1.3,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 3.180707708786081,
+     "storyId": "1eamucqecna7",
+     "headline": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 1.692963449781228,
+     "storyId": "1ejwf8186y50",
+     "headline": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -1.2284972080820316,
+     "storyId": "1dtm3jav1inp",
+     "headline": "Banks and Kim want a 72-hour reporting clock for frontier AI risks"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.1400689103491957,
+     "storyId": "bg7liy1vk228",
+     "headline": "Convert 1 FET (Artificial Superintelligence Alliance) to EUR (EUR)"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 0.9200444146293233,
+     "storyId": "1aazujz1pscl",
+     "headline": "Is insurance the answer?"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 4.5
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.7
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -1.2
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1.1
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.6
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 9,
+   "scoredByAI": 0,
+   "computedAt": 1797292800000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 33,
+   "level": "Guarded",
+   "raw": 33,
+   "news": 41,
+   "anchor": {
+    "index": 26,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.87,
+      "index": 26,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 121 in the year before",
+      "asOf": "2026-12-01"
+     }
+    ]
+   },
+   "pressure": 2.8,
+   "relief": 0.1,
+   "drivers": [
+    {
+     "label": "Self-improvement",
+     "delta": 1.692963449781228,
+     "storyId": "1ejwf8186y50",
+     "headline": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.1400689103491957,
+     "storyId": "bg7liy1vk228",
+     "headline": "Convert 1 FET (Artificial Superintelligence Alliance) to EUR (EUR)"
+    }
+   ],
+   "components": [
+    {
+     "label": "Self-improvement",
+     "value": 1.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1.1
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 3,
+   "scoredByAI": 0,
+   "computedAt": 1797292800000
+  }
  }
 ]

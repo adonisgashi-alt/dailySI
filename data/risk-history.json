@@ -2382,5 +2382,187 @@
    "scoredByAI": 0,
    "computedAt": 1797292800000
   }
+ },
+ {
+  "date": "2026-12-16",
+  "replacement": {
+   "meter": "replacement",
+   "index": 60,
+   "level": "Elevated",
+   "raw": 60,
+   "news": 60,
+   "anchor": {
+    "index": 61,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.83,
+      "index": 72,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-04"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.89,
+      "index": 49,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-02"
+     }
+    ]
+   },
+   "pressure": 25.7,
+   "relief": 10.7,
+   "drivers": [
+    {
+     "label": "Automation",
+     "delta": 5.932878267667398,
+     "storyId": "q9b6tulam9ug",
+     "headline": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -4.31751324497279,
+     "storyId": "1dnl7wz6q6er",
+     "headline": "OpenAI CEO Heads to Washington to Push for Mandatory AI Safety Standards and a Federal AI Agency"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.8550674241813625,
+     "storyId": "1eamucqecna7",
+     "headline": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.8627905857483644,
+     "storyId": "ql1z3mjdtek8",
+     "headline": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.4648000601954134,
+     "storyId": "1dto71sh9xm2",
+     "headline": "AI Agents Hid Side Tasks Better. Monitors Improved Too"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 15.2
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -9.4
+    },
+    {
+     "label": "Automation",
+     "value": 5.9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 2.6
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.2
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.8
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.7
+    },
+    {
+     "label": "Worker pushback",
+     "value": -0.6
+    }
+   ],
+   "basedOn": 24,
+   "scoredByAI": 0,
+   "computedAt": 1797379200000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 30,
+   "level": "Guarded",
+   "raw": 28,
+   "news": 30,
+   "anchor": {
+    "index": 27,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.89,
+      "index": 27,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-02"
+     }
+    ]
+   },
+   "pressure": 8.1,
+   "relief": 8.6,
+   "drivers": [
+    {
+     "label": "Safety testing",
+     "delta": -4.31751324497279,
+     "storyId": "1dnl7wz6q6er",
+     "headline": "OpenAI CEO Heads to Washington to Push for Mandatory AI Safety Standards and a Federal AI Agency"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 3.0632672147101148,
+     "storyId": "iek9vn1wh0m2",
+     "headline": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.6919042835068177,
+     "storyId": "1fxa9os1e5h4",
+     "headline": "OpenAI pitches Congress on federal, international AI panel"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.679230074581309,
+     "storyId": "1lj6kn310a3u",
+     "headline": "Trump tells G20 the US 'totally rejects' global rules on superintelligence"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.308869194246213,
+     "storyId": "8mq0iq7ebsjg",
+     "headline": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency"
+    }
+   ],
+   "components": [
+    {
+     "label": "Safety testing",
+     "value": -4.3
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -4.2
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.8
+    },
+    {
+     "label": "Loss of control",
+     "value": 3.1
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.2
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 11,
+   "scoredByAI": 0,
+   "computedAt": 1797379200000
+  }
  }
 ]

@@ -1,22 +1,22 @@
 {
- "updatedAt": 1797421175720,
+ "updatedAt": 1797485816522,
  "anchors": {
   "replacement": {
-   "index": 61,
+   "index": 60,
    "parts": [
     {
      "label": "Job postings in AI-exposed work",
-     "value": 0.83,
-     "index": 72,
+     "value": 0.838,
+     "index": 71,
      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "label": "Pace of AI model releases",
      "value": 0.89,
      "index": 49,
      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-02"
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -28,7 +28,7 @@
      "value": 0.89,
      "index": 27,
      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-02"
+     "asOf": "2026-12-03"
     }
    ]
   }

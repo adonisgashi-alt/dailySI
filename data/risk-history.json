@@ -2564,5 +2564,187 @@
    "scoredByAI": 0,
    "computedAt": 1797379200000
   }
+ },
+ {
+  "date": "2026-12-17",
+  "replacement": {
+   "meter": "replacement",
+   "index": 58,
+   "level": "Elevated",
+   "raw": 58,
+   "news": 56,
+   "anchor": {
+    "index": 60,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.89,
+      "index": 49,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-03"
+     }
+    ]
+   },
+   "pressure": 25.2,
+   "relief": 14.6,
+   "drivers": [
+    {
+     "label": "Safety measures",
+     "delta": -3.9758908508918065,
+     "storyId": "1y39drr1q5h0",
+     "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.507555339136741,
+     "storyId": "mcfio31r2de6",
+     "headline": "Anthropic Names Arm Co-Developer of Model Hardware Standard, Extending AI Agents to Sensors and Robots"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.253437183796316,
+     "storyId": "1roculdu6hgp",
+     "headline": "Anthropic's 43,000 AI agents at work: The takeaways"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.116871586689977,
+     "storyId": "8xgnn914s22a",
+     "headline": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents"
+    },
+    {
+     "label": "Worker pushback",
+     "delta": -2.0016296788986563,
+     "storyId": "8efop31ie27v",
+     "headline": "Four States Sue OpenAI, Anthropic, Meta and Others, Seek Halt to Frontier AI Training"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 21.5
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -4.9
+    },
+    {
+     "label": "Safety measures",
+     "value": -4
+    },
+    {
+     "label": "Worker pushback",
+     "value": -3.1
+    },
+    {
+     "label": "Capability limits",
+     "value": -2.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1.1
+    },
+    {
+     "label": "Capability releases",
+     "value": 1.1
+    },
+    {
+     "label": "Self-improvement",
+     "value": 0.9
+    }
+   ],
+   "basedOn": 31,
+   "scoredByAI": 0,
+   "computedAt": 1797465600000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 27,
+   "level": "Guarded",
+   "raw": 27,
+   "news": 26,
+   "anchor": {
+    "index": 27,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.89,
+      "index": 27,
+      "source": "Epoch AI notable models from companies; 52 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-03"
+     }
+    ]
+   },
+   "pressure": 4.2,
+   "relief": 11.8,
+   "drivers": [
+    {
+     "label": "Pauses & kill switches",
+     "delta": -4.003259357797313,
+     "storyId": "8efop31ie27v",
+     "headline": "Four States Sue OpenAI, Anthropic, Meta and Others, Seek Halt to Frontier AI Training"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -2.6505939005945374,
+     "storyId": "1y39drr1q5h0",
+     "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -1.298002264094729,
+     "storyId": "n42wjrz7i519",
+     "headline": "Bipartisan Senate bill would let Commerce halt risky frontier AI work for up to 30 days"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.2881545617412746,
+     "storyId": "izb1n3h1y0aj",
+     "headline": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency"
+    },
+    {
+     "label": "Capability limits",
+     "delta": -1.2854042703635336,
+     "storyId": "1f05u86cr0do",
+     "headline": "RadAIBench: Frontier AI models fail 81% to 96% of full CT reports"
+    }
+   ],
+   "components": [
+    {
+     "label": "Pauses & kill switches",
+     "value": -5.3
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.4
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.7
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -2.5
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.3
+    },
+    {
+     "label": "Self-improvement",
+     "value": 0.9
+    }
+   ],
+   "basedOn": 11,
+   "scoredByAI": 0,
+   "computedAt": 1797465600000
+  }
  }
 ]

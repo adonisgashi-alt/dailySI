@@ -2746,5 +2746,183 @@
    "scoredByAI": 0,
    "computedAt": 1797465600000
   }
+ },
+ {
+  "date": "2026-12-18",
+  "replacement": {
+   "meter": "replacement",
+   "index": 58,
+   "level": "Elevated",
+   "raw": 58,
+   "news": 56,
+   "anchor": {
+    "index": 60,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.9,
+      "index": 49,
+      "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-04"
+     }
+    ]
+   },
+   "pressure": 32.1,
+   "relief": 19.3,
+   "drivers": [
+    {
+     "label": "Regulation & oversight",
+     "delta": -7.872098165956693,
+     "storyId": "7yh8914c9bf5",
+     "headline": "Four States Sue OpenAI, Anthropic, Meta and Others, Seek Halt to Frontier AI Training"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 5.222162659895432,
+     "storyId": "771somxgsl6q",
+     "headline": "What are Anthropic's Claude Conjectures? Hundreds of untested AI biology ideas, and $100 million to test them"
+    },
+    {
+     "label": "Automation",
+     "delta": 3.4032928056109615,
+     "storyId": "6fmoqn1qu7r6",
+     "headline": "Business automation startup Solid raises $6M for autonomous AI agents"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.144075449549004,
+     "storyId": "z25lrc1myvo9",
+     "headline": "Pharma.AI Q4 2026 Release Recap: Advancing Toward Pharmaceutical Superintelligence Through Specialized Models, Agentic Orchestration, and Open Longevity Science"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.3680259613667385,
+     "storyId": "1qq1jzk17bz6",
+     "headline": "Arm and Anthropic want one standard for AI agents in robotics and industry"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 24.5
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -12.5
+    },
+    {
+     "label": "Safety measures",
+     "value": -4.5
+    },
+    {
+     "label": "Automation",
+     "value": 4.1
+    },
+    {
+     "label": "Capability releases",
+     "value": 1.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1.1
+    },
+    {
+     "label": "Worker pushback",
+     "value": -1.1
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.9
+    }
+   ],
+   "basedOn": 34,
+   "scoredByAI": 0,
+   "computedAt": 1797552000000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 27,
+   "level": "Guarded",
+   "raw": 27,
+   "news": 27,
+   "anchor": {
+    "index": 27,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 0.9,
+      "index": 27,
+      "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-04"
+     }
+    ]
+   },
+   "pressure": 3.7,
+   "relief": 9.9,
+   "drivers": [
+    {
+     "label": "Pauses & kill switches",
+     "delta": -3.148839266382677,
+     "storyId": "7yh8914c9bf5",
+     "headline": "Four States Sue OpenAI, Anthropic, Meta and Others, Seek Halt to Frontier AI Training"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -1.895572387052621,
+     "storyId": "1ijoyjn10amu",
+     "headline": "Incoming House Speaker Jeffries backs mandatory AI safety tests"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -1.6476246223208426,
+     "storyId": "1c5lw39xilyx",
+     "headline": "Governor Sherrill Unveils AI Safety Framework, Announces Joint Effort with Legislative Leaders to Protect New Jerseyans"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.2576301798196017,
+     "storyId": "z25lrc1myvo9",
+     "headline": "Pharma.AI Q4 2026 Release Recap: Advancing Toward Pharmaceutical Superintelligence Through Specialized Models, Agentic Orchestration, and Open Longevity Science"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -1.1600166834120254,
+     "storyId": "l8ncv0xebao4",
+     "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+    }
+   ],
+   "components": [
+    {
+     "label": "Pauses & kill switches",
+     "value": -4.3
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.1
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.8
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -2.8
+    },
+    {
+     "label": "Self-improvement",
+     "value": 0.6
+    }
+   ],
+   "basedOn": 12,
+   "scoredByAI": 0,
+   "computedAt": 1797552000000
+  }
  }
 ]

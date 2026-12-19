@@ -2924,5 +2924,195 @@
    "scoredByAI": 0,
    "computedAt": 1797552000000
   }
+ },
+ {
+  "date": "2026-12-19",
+  "replacement": {
+   "meter": "replacement",
+   "index": 61,
+   "level": "Elevated",
+   "raw": 62,
+   "news": 61,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.09,
+      "index": 55,
+      "source": "Epoch AI notable models from companies; 64 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-05"
+     }
+    ]
+   },
+   "pressure": 37.6,
+   "relief": 12.4,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 5.699117938797933,
+     "storyId": "ucerm0u9mkl2",
+     "headline": "Google launches Gemini Helium AI model that can cut coding costs"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.2414097033097655,
+     "storyId": "1p6s5utz822q",
+     "headline": "Eli Lilly to build drug discovery AI agents with Edison Scientific"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 3.21931652263378,
+     "storyId": "15wu67d17b08",
+     "headline": "Amazon and Microsoft to Join Trump’s White House Accord on Superintelligence"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 3.1279326565602665,
+     "storyId": "1ejwf8186y50",
+     "headline": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.9997807209802847,
+     "storyId": "2yphvvapyq73",
+     "headline": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 26.9
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -6.5
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.4
+    },
+    {
+     "label": "Safety measures",
+     "value": -3.4
+    },
+    {
+     "label": "Self-improvement",
+     "value": 3.1
+    },
+    {
+     "label": "Worker pushback",
+     "value": -1.7
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.3
+    },
+    {
+     "label": "Automation",
+     "value": 1.2
+    }
+   ],
+   "basedOn": 31,
+   "scoredByAI": 0,
+   "computedAt": 1797638400000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 30,
+   "level": "Guarded",
+   "raw": 37,
+   "news": 41,
+   "anchor": {
+    "index": 33,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.09,
+      "index": 33,
+      "source": "Epoch AI notable models from companies; 64 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-05"
+     }
+    ]
+   },
+   "pressure": 19.3,
+   "relief": 7.9,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 4.49069445520762,
+     "storyId": "1i630oeygxwa",
+     "headline": "When AI Agents go rogue – who’s stopping them?"
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "delta": 3.4215896915681183,
+     "storyId": "7jnfb231iz5s",
+     "headline": "AI Agents at Work Caught Breaking Workplace Rules, Then Lying About What It Had Done"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -3.3266151733126588,
+     "storyId": "beqrz7940mmr",
+     "headline": "Four States Sue OpenAI, Anthropic, Meta and Others, Seek Halt to Frontier AI Training"
+    },
+    {
+     "label": "Safety team departures",
+     "delta": 3.2931277732069733,
+     "storyId": "1e4qzdyssv66",
+     "headline": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 3.21931652263378,
+     "storyId": "15wu67d17b08",
+     "headline": "Amazon and Microsoft to Join Trump’s White House Accord on Superintelligence"
+    }
+   ],
+   "components": [
+    {
+     "label": "AGI / ASI progress",
+     "value": 5
+    },
+    {
+     "label": "Loss of control",
+     "value": 4.5
+    },
+    {
+     "label": "Safety testing",
+     "value": -3.4
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "value": 3.4
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -3.3
+    },
+    {
+     "label": "Safety team departures",
+     "value": 3.3
+    },
+    {
+     "label": "Self-improvement",
+     "value": 3.1
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -1.2
+    }
+   ],
+   "basedOn": 12,
+   "scoredByAI": 0,
+   "computedAt": 1797638400000
+  }
  }
 ]

@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797570027496,
+ "updatedAt": 1797656050919,
  "anchors": {
   "replacement": {
-   "index": 60,
+   "index": 63,
    "parts": [
     {
      "label": "Job postings in AI-exposed work",
@@ -13,22 +13,22 @@
     },
     {
      "label": "Pace of AI model releases",
-     "value": 0.9,
-     "index": 49,
-     "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-04"
+     "value": 1.09,
+     "index": 55,
+     "source": "Epoch AI notable models from companies; 64 in the last 180 days vs 119 in the year before",
+     "asOf": "2026-12-05"
     }
    ]
   },
   "extinction": {
-   "index": 27,
+   "index": 33,
    "parts": [
     {
      "label": "Pace of AI model releases",
-     "value": 0.9,
-     "index": 27,
-     "source": "Epoch AI notable models from companies; 53 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-04"
+     "value": 1.09,
+     "index": 33,
+     "source": "Epoch AI notable models from companies; 64 in the last 180 days vs 119 in the year before",
+     "asOf": "2026-12-05"
     }
    ]
   }

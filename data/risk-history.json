@@ -3300,5 +3300,191 @@
    "scoredByAI": 0,
    "computedAt": 1797724800000
   }
+ },
+ {
+  "date": "2026-12-21",
+  "replacement": {
+   "meter": "replacement",
+   "index": 59,
+   "level": "Elevated",
+   "raw": 59,
+   "news": 57,
+   "anchor": {
+    "index": 62,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.04,
+      "index": 53,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 121 in the year before",
+      "asOf": "2026-12-07"
+     }
+    ]
+   },
+   "pressure": 22.6,
+   "relief": 12.4,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 3.7019937342311517,
+     "storyId": "1ns0bbg15g0k",
+     "headline": "Simple AI agents outperform complex analysis tools at detecting software logic bugs"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -3.0439365680589074,
+     "storyId": "5rxi6nubjoqn",
+     "headline": "Timothée Chalamet SNL AI Safety Plea Includes F-Bomb as He Warns 'We Don't All Want To F***Ing Die'"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.7588769877226866,
+     "storyId": "44mkxtf5ezul",
+     "headline": "Governing AI Agents: 5 Questions Business Leaders Must Answer"
+    },
+    {
+     "label": "Capability limits",
+     "delta": -2.476790133682115,
+     "storyId": "6lnexx1ei4bf",
+     "headline": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -2.144243203801315,
+     "storyId": "bb71031u3gr6",
+     "headline": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 15.6
+    },
+    {
+     "label": "Safety measures",
+     "value": -6.5
+    },
+    {
+     "label": "Capability limits",
+     "value": -4.6
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.6
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.8
+    },
+    {
+     "label": "Worker pushback",
+     "value": -0.6
+    },
+    {
+     "label": "Automation",
+     "value": 0.6
+    }
+   ],
+   "basedOn": 30,
+   "scoredByAI": 0,
+   "computedAt": 1797811200000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 36,
+   "level": "Guarded",
+   "raw": 38,
+   "news": 44,
+   "anchor": {
+    "index": 31,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.04,
+      "index": 31,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 121 in the year before",
+      "asOf": "2026-12-07"
+     }
+    ]
+   },
+   "pressure": 19.5,
+   "relief": 5.4,
+   "drivers": [
+    {
+     "label": "Deceptive or misaligned behavior",
+     "delta": 7.571173527916021,
+     "storyId": "1ycrgw317235",
+     "headline": "Indian-origin Google engineer Neel Nanda resigns, warns of AI safety risks"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.62372400652675,
+     "storyId": "pfdu1y11a6vy",
+     "headline": "Senate passes AI chip export controls amid Nvidia scandal"
+    },
+    {
+     "label": "Safety team departures",
+     "delta": 1.7027890952329754,
+     "storyId": "gvmst01f77iy",
+     "headline": "Google, OpenAI and Anthropic See More Than 20 AI Safety Staff Depart in Six Months"
+    },
+    {
+     "label": "Safety team departures",
+     "delta": 1.6064562534165896,
+     "storyId": "19drhnq2zwn7",
+     "headline": "A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant government action, says David Sacks"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 1.605934173059134,
+     "storyId": "1ejwf8186y50",
+     "headline": "Preserving human understanding in the age of superintelligence"
+    }
+   ],
+   "components": [
+    {
+     "label": "Deceptive or misaligned behavior",
+     "value": 7.6
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.5
+    },
+    {
+     "label": "Safety team departures",
+     "value": 3.3
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.8
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -2.6
+    },
+    {
+     "label": "Self-improvement",
+     "value": 1.6
+    },
+    {
+     "label": "Loss of control",
+     "value": 1.5
+    }
+   ],
+   "basedOn": 15,
+   "scoredByAI": 0,
+   "computedAt": 1797811200000
+  }
  }
 ]

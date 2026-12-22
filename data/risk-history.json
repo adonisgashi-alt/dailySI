@@ -3486,5 +3486,95 @@
    "scoredByAI": 0,
    "computedAt": 1797811200000
   }
+ },
+ {
+  "date": "2026-12-22",
+  "replacement": {
+   "meter": "replacement",
+   "index": 59,
+   "level": "Elevated",
+   "raw": 59,
+   "news": 57,
+   "anchor": {
+    "index": 62,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.05,
+      "index": 53,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 120 in the year before",
+      "asOf": "2026-12-08"
+     }
+    ]
+   },
+   "pressure": 2.6,
+   "relief": 0.5,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 1.761973024132736,
+     "storyId": "1ky0e5p1mrwm",
+     "headline": "Instinct is the first AI agent given access to Amazon listings"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 2.1
+    },
+    {
+     "label": "Automation",
+     "value": 0.5
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -0.2
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.2
+    },
+    {
+     "label": "Capability limits",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 9,
+   "scoredByAI": 0,
+   "computedAt": 1797897600000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 33,
+   "level": "Guarded",
+   "raw": 31,
+   "news": 30,
+   "anchor": {
+    "index": 31,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.05,
+      "index": 31,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 120 in the year before",
+      "asOf": "2026-12-08"
+     }
+    ]
+   },
+   "pressure": 0,
+   "relief": 0,
+   "drivers": [],
+   "components": [],
+   "basedOn": 1,
+   "scoredByAI": 0,
+   "computedAt": 1797897600000
+  }
  }
 ]

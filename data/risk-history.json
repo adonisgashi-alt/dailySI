@@ -3576,5 +3576,195 @@
    "scoredByAI": 0,
    "computedAt": 1797897600000
   }
+ },
+ {
+  "date": "2026-12-23",
+  "replacement": {
+   "meter": "replacement",
+   "index": 61,
+   "level": "Elevated",
+   "raw": 61,
+   "news": 60,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.06,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-09"
+     }
+    ]
+   },
+   "pressure": 35.1,
+   "relief": 12.3,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 4.123133069648456,
+     "storyId": "1nhsyc6pp6nk",
+     "headline": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled."
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.4611784551619094,
+     "storyId": "522hdumc2r0m",
+     "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -3.215389912100049,
+     "storyId": "9ufqa134grwf",
+     "headline": "Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.7439734708368477,
+     "storyId": "107h75po3niz",
+     "headline": "Attorney General Jackley AI safety and privacy in bankruptcy sale"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.661387566092739,
+     "storyId": "1qcgm27duk0e",
+     "headline": "New concerns over AI safety after OpenAI agents go rogue"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 26.6
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -8.1
+    },
+    {
+     "label": "Self-improvement",
+     "value": 4.1
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 2.5
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.9
+    },
+    {
+     "label": "Safety measures",
+     "value": -1.5
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.9
+    }
+   ],
+   "basedOn": 34,
+   "scoredByAI": 0,
+   "computedAt": 1797984000000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 36,
+   "level": "Guarded",
+   "raw": 38,
+   "news": 43,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.06,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-09"
+     }
+    ]
+   },
+   "pressure": 23.5,
+   "relief": 8.6,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 4.4356459434878985,
+     "storyId": "1qcgm27duk0e",
+     "headline": "New concerns over AI safety after OpenAI agents go rogue"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 4.168331316425332,
+     "storyId": "1ar53ln1itqq",
+     "headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 3.6483606693174018,
+     "storyId": "1mxibir1h34r",
+     "headline": "US Senator Sanders seeks ban on AI superintelligence"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -3.215389912100049,
+     "storyId": "9ufqa134grwf",
+     "headline": "Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill"
+    },
+    {
+     "label": "Capability limits",
+     "delta": -2.832820988880326,
+     "storyId": "7pvrkh1b0zuv",
+     "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 12.3
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -5.2
+    },
+    {
+     "label": "Self-improvement",
+     "value": 4.1
+    },
+    {
+     "label": "Safety team departures",
+     "value": 3.5
+    },
+    {
+     "label": "Capability limits",
+     "value": -2.8
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "value": 2.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 1
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -0.6
+    }
+   ],
+   "basedOn": 15,
+   "scoredByAI": 0,
+   "computedAt": 1797984000000
+  }
  }
 ]

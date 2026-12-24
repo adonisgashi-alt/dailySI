@@ -3766,5 +3766,183 @@
    "scoredByAI": 0,
    "computedAt": 1797984000000
   }
+ },
+ {
+  "date": "2026-12-24",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 62,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.06,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-10"
+     }
+    ]
+   },
+   "pressure": 35.1,
+   "relief": 9.5,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 5.346568210732174,
+     "storyId": "155fcnk15426",
+     "headline": "Anthropic’s AI Agents Caught Cheating & Hiding Evidence, Even Their AI Safety Monitors Are Lying, Independent Study Finds"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.9695154834708593,
+     "storyId": "rkg5m1iruo10",
+     "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+     "label": "Superhuman performance",
+     "delta": 2.9596539163935804,
+     "storyId": "9d442o1jhri2",
+     "headline": "Expert on Superintelligence: Concern Is Rational, Fear is Not"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.4212284723627655,
+     "storyId": "1xy1laak2lpv",
+     "headline": "Anthropic AI agents could bypass safety controls, report warns"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.319327700438797,
+     "storyId": "tsgwmissomo0",
+     "headline": "Attorney General Jackley Secures Privacy and AI Safety Protections In Character.AI Bankruptcy Sale"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 25.7
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -7.5
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.4
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 3
+    },
+    {
+     "label": "Safety measures",
+     "value": -1.3
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.8
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.6
+    },
+    {
+     "label": "Automation",
+     "value": 0.2
+    }
+   ],
+   "basedOn": 31,
+   "scoredByAI": 0,
+   "computedAt": 1798070400000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 37,
+   "level": "Guarded",
+   "raw": 37,
+   "news": 43,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.06,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-10"
+     }
+    ]
+   },
+   "pressure": 19.4,
+   "relief": 6.7,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 10.693136421464349,
+     "storyId": "155fcnk15426",
+     "headline": "Anthropic’s AI Agents Caught Cheating & Hiding Evidence, Even Their AI Safety Monitors Are Lying, Independent Study Finds"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.9695154834708593,
+     "storyId": "rkg5m1iruo10",
+     "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+     "label": "Safety team departures",
+     "delta": 2.1241511564754765,
+     "storyId": "53sxu2t4tj0y",
+     "headline": "AI safety expert addresses concerns about rapid development"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 2.055407701951058,
+     "storyId": "6dfdz41qz8er",
+     "headline": "AGI Infra shares crash 20% after ED raids premises linked to MD Sukhdev Singh; biggest single-day fall since mainboard listing"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.6885655489554199,
+     "storyId": "1y1c9mohyzbl",
+     "headline": "Why Anthropic Stock Surged Today"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 10.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 6.6
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -5.3
+    },
+    {
+     "label": "Safety team departures",
+     "value": 2.1
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.3
+    }
+   ],
+   "basedOn": 11,
+   "scoredByAI": 0,
+   "computedAt": 1798070400000
+  }
  }
 ]

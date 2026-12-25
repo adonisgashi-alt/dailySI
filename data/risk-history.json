@@ -3944,5 +3944,187 @@
    "scoredByAI": 0,
    "computedAt": 1798070400000
   }
+ },
+ {
+  "date": "2026-12-25",
+  "replacement": {
+   "meter": "replacement",
+   "index": 63,
+   "level": "High",
+   "raw": 63,
+   "news": 63,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-11"
+     }
+    ]
+   },
+   "pressure": 41.8,
+   "relief": 6.4,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 7.3521445308154085,
+     "storyId": "jmu701llnpr6",
+     "headline": "OpenAI resumes testing AI model whose agents created 'daughter,' held wedding"
+    },
+    {
+     "label": "Superhuman performance",
+     "delta": 3.2549437534308017,
+     "storyId": "1ax8zczxj7x9",
+     "headline": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.1258574251811804,
+     "storyId": "grbsye1poh22",
+     "headline": "Anthropic's internal AI agents could cheat safety controls, report says"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.5141461013792683,
+     "storyId": "jztlpl1i78ht",
+     "headline": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.4967472361017626,
+     "storyId": "e5lx1n167x42",
+     "headline": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 24.1
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 7.7
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 5.4
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -3.8
+    },
+    {
+     "label": "Capability releases",
+     "value": 1.8
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.8
+    },
+    {
+     "label": "Safety measures",
+     "value": -1.3
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.4
+    }
+   ],
+   "basedOn": 35,
+   "scoredByAI": 0,
+   "computedAt": 1798156800000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 40,
+   "level": "Guarded",
+   "raw": 42,
+   "news": 52,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-11"
+     }
+    ]
+   },
+   "pressure": 28.3,
+   "relief": 1.6,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 6.251714850362361,
+     "storyId": "grbsye1poh22",
+     "headline": "Anthropic's internal AI agents could cheat safety controls, report says"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 2.784540775494274,
+     "storyId": "1p7l76wb67uk",
+     "headline": "Anthropic’s AI Safety Systems May Fail To Detect Rogue Agents, Study Finds"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 2.620769932321144,
+     "storyId": "tss9hu5l6086",
+     "headline": "AI agents are accelerating cyberattacks against states. Can they keep up?"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 2.434217986004395,
+     "storyId": "doup431s8spn",
+     "headline": "Microsoft Reveals Hacker Conversations with AI Agents"
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "delta": 2.379618936435342,
+     "storyId": "tnx3ku8ozn9a",
+     "headline": "METR report finds Anthropic struggling to monitor its AI agents"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 7.9
+    },
+    {
+     "label": "Weapons capability",
+     "value": 5.1
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "value": 4.6
+    },
+    {
+     "label": "Safety team departures",
+     "value": 1.7
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.6
+    }
+   ],
+   "basedOn": 17,
+   "scoredByAI": 0,
+   "computedAt": 1798156800000
+  }
  }
 ]

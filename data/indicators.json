@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798091445963,
+ "updatedAt": 1798177308928,
  "anchors": {
   "replacement": {
    "index": 63,
@@ -13,10 +13,10 @@
     },
     {
      "label": "Pace of AI model releases",
-     "value": 1.06,
+     "value": 1.07,
      "index": 54,
-     "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-10"
+     "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+     "asOf": "2026-12-11"
     }
    ]
   },
@@ -25,10 +25,10 @@
    "parts": [
     {
      "label": "Pace of AI model releases",
-     "value": 1.06,
+     "value": 1.07,
      "index": 32,
-     "source": "Epoch AI notable models from companies; 62 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-10"
+     "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+     "asOf": "2026-12-11"
     }
    ]
   }

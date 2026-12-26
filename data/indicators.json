@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798177308928,
+ "updatedAt": 1798263437078,
  "anchors": {
   "replacement": {
    "index": 63,
@@ -16,7 +16,7 @@
      "value": 1.07,
      "index": 54,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-12"
     }
    ]
   },
@@ -28,7 +28,7 @@
      "value": 1.07,
      "index": 32,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-12"
     }
    ]
   }

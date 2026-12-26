@@ -4126,5 +4126,187 @@
    "scoredByAI": 0,
    "computedAt": 1798156800000
   }
+ },
+ {
+  "date": "2026-12-26",
+  "replacement": {
+   "meter": "replacement",
+   "index": 64,
+   "level": "High",
+   "raw": 64,
+   "news": 66,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-12"
+     }
+    ]
+   },
+   "pressure": 48.1,
+   "relief": 6.2,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 6.566877674659887,
+     "storyId": "d25q0rx3mpx3",
+     "headline": "AI agents fall in love? OpenAI reveals bizarre virtual wedding and ‘daughter’ experiment"
+    },
+    {
+     "label": "Superhuman performance",
+     "delta": 5.725394673244911,
+     "storyId": "1kfuwvm7ptsn",
+     "headline": "\"This is an urgent moment for AI\": Sam Altman calls for a federal agency to rein in superintelligence"
+    },
+    {
+     "label": "Superhuman performance",
+     "delta": 4.288741154713668,
+     "storyId": "148a4oui0b6m",
+     "headline": "🤖 Elon Musk has predicted that artificial intelligence could surpass human intelligence in almost every field by 2027. In a post on X on December 25, Musk said digital superintelligence could outperform almost all, or possibly all, humans across different areas"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.5739988230217414,
+     "storyId": "jmu701llnpr6",
+     "headline": "OpenAI to resume internal use of AI model whose agents planned wedding"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.5105934661494085,
+     "storyId": "y6ev5v11f8rv",
+     "headline": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 26.3
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 11.7
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -5.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.5
+    },
+    {
+     "label": "Physical automation",
+     "value": 3.9
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.8
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.3
+    },
+    {
+     "label": "Safety measures",
+     "value": -0.2
+    }
+   ],
+   "basedOn": 32,
+   "scoredByAI": 0,
+   "computedAt": 1798243200000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 41,
+   "level": "Guarded",
+   "raw": 41,
+   "news": 50,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-12"
+     }
+    ]
+   },
+   "pressure": 29.8,
+   "relief": 4.4,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 8.20859709332486,
+     "storyId": "d25q0rx3mpx3",
+     "headline": "AI agents fall in love? OpenAI reveals bizarre virtual wedding and ‘daughter’ experiment"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 7.021186932298817,
+     "storyId": "y6ev5v11f8rv",
+     "headline": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 3.175171647902465,
+     "storyId": "1y2hqr81eslv",
+     "headline": "OpenAI revises rogue AI account"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -3.0669511852365936,
+     "storyId": "26x4qt14uh16",
+     "headline": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 2.8591607698091117,
+     "storyId": "148a4oui0b6m",
+     "headline": "🤖 Elon Musk has predicted that artificial intelligence could surpass human intelligence in almost every field by 2027. In a post on X on December 25, Musk said digital superintelligence could outperform almost all, or possibly all, humans across different areas"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 18.4
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 9.8
+    },
+    {
+     "label": "Safety testing",
+     "value": -3.1
+    },
+    {
+     "label": "Deceptive or misaligned behavior",
+     "value": 1.6
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.1
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -0.2
+    }
+   ],
+   "basedOn": 15,
+   "scoredByAI": 0,
+   "computedAt": 1798243200000
+  }
  }
 ]

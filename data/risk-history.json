@@ -4308,5 +4308,187 @@
    "scoredByAI": 0,
    "computedAt": 1798243200000
   }
+ },
+ {
+  "date": "2026-12-27",
+  "replacement": {
+   "meter": "replacement",
+   "index": 63,
+   "level": "High",
+   "raw": 63,
+   "news": 62,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-13"
+     }
+    ]
+   },
+   "pressure": 27.1,
+   "relief": 5.7,
+   "drivers": [
+    {
+     "label": "Superhuman performance",
+     "delta": 8.218392639532636,
+     "storyId": "148a4oui0b6m",
+     "headline": "Elon Musk Predicts Digital Superintelligence Will Exceed ‘Almost All’ Humans at ‘Everything in 2027’"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.9757926390845015,
+     "storyId": "1iyw48e16qpt",
+     "headline": "Amazon Blinks on AI Shopping: Talks With OpenAI and Meta Could Reopen Its Store to Bots"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -2.4536312609007394,
+     "storyId": "gir59r1qq3b5",
+     "headline": "Economic Survey 2026-27 To Have Dedicated Chapter On AI Safety, Regulation And Human Oversight: CEA"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.2368439906355264,
+     "storyId": "bvq34z1dsp3j",
+     "headline": "Your AI Agent Isn’t Working for You"
+    },
+    {
+     "label": "Physical automation",
+     "delta": 1.8016357821182905,
+     "storyId": "15w2u49j8f7n",
+     "headline": "Renesas and robotics startup Atom agree to develop humanoid robot chips"
+    }
+   ],
+   "components": [
+    {
+     "label": "Superhuman performance",
+     "value": 9.7
+    },
+    {
+     "label": "Autonomous agents",
+     "value": 8.9
+    },
+    {
+     "label": "Physical automation",
+     "value": 2.9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 2.8
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -2.5
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.3
+    },
+    {
+     "label": "Capability releases",
+     "value": 1
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.2
+    }
+   ],
+   "basedOn": 22,
+   "scoredByAI": 0,
+   "computedAt": 1798329600000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 38,
+   "level": "Guarded",
+   "raw": 38,
+   "news": 43,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-13"
+     }
+    ]
+   },
+   "pressure": 19.5,
+   "relief": 5.6,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 8.700203037983425,
+     "storyId": "d25q0rx3mpx3",
+     "headline": "OpenAI reveals bizarre new details and images of rogue AI bots’ ‘virtual wedding’"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 3.2873570558130543,
+     "storyId": "148a4oui0b6m",
+     "headline": "Elon Musk Predicts Digital Superintelligence Will Exceed ‘Almost All’ Humans at ‘Everything in 2027’"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.9679807140404066,
+     "storyId": "20josmxda7h8",
+     "headline": "Sam Altman Proposes New US Federal Agency to Regulate Frontier AI, Urges \"Caps on AI Intelligence Relative to Humans\""
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.4536312609007394,
+     "storyId": "gir59r1qq3b5",
+     "headline": "Economic Survey 2026-27 To Have Dedicated Chapter On AI Safety, Regulation And Human Oversight: CEA"
+    },
+    {
+     "label": "Existential warnings",
+     "delta": 2.167448092358245,
+     "storyId": "y6ev5v11f8rv",
+     "headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 8.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 7.8
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -5.4
+    },
+    {
+     "label": "Existential warnings",
+     "value": 2.2
+    },
+    {
+     "label": "Safety team departures",
+     "value": 0.8
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 13,
+   "scoredByAI": 0,
+   "computedAt": 1798329600000
+  }
  }
 ]

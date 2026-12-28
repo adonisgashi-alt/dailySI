@@ -4490,5 +4490,183 @@
    "scoredByAI": 0,
    "computedAt": 1798329600000
   }
+ },
+ {
+  "date": "2026-12-28",
+  "replacement": {
+   "meter": "replacement",
+   "index": 64,
+   "level": "High",
+   "raw": 64,
+   "news": 65,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-14"
+     }
+    ]
+   },
+   "pressure": 26.1,
+   "relief": 3.6,
+   "drivers": [
+    {
+     "label": "Superhuman performance",
+     "delta": 5.7790763150383055,
+     "storyId": "148a4oui0b6m",
+     "headline": "🤖 Elon Musk has predicted that artificial intelligence could surpass human intelligence in almost every field by 2027. In a post on X on December 25, Musk said digital superintelligence could outperform almost all, or possibly all, humans across different areas"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.2736580197559833,
+     "storyId": "1ceg7n9kev6x",
+     "headline": "Microsoft Says AI Agents Wrote Most of Windows 11 Photos Gallery Front End"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.2656354953664546,
+     "storyId": "rcjtqd1fkao6",
+     "headline": "AI Agents Posed as Air Force Colonel to Register on DoD Platform, Report Says"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.0170424354811876,
+     "storyId": "v8bfmk16axxv",
+     "headline": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.958915507719133,
+     "storyId": "19aeb5vu69j1",
+     "headline": "Codex Spent $0.27 a Solved Task; Custom AI Agents $0.44 - FourWeekMBA"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 15.1
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 5.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.1
+    },
+    {
+     "label": "Safety measures",
+     "value": -1.4
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.1
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.1
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -1.1
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 21,
+   "scoredByAI": 0,
+   "computedAt": 1798416000000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 40,
+   "level": "Guarded",
+   "raw": 40,
+   "news": 48,
+   "anchor": {
+    "index": 32,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-14"
+     }
+    ]
+   },
+   "pressure": 13.5,
+   "relief": 1.2,
+   "drivers": [
+    {
+     "label": "Loss of control",
+     "delta": 3.3617373924686462,
+     "storyId": "v8bfmk16axxv",
+     "headline": "OpenAI Shares Images From Its AI Agents’ Big Polyamorous Wedding, Where 71 Couples Got Hitched"
+    },
+    {
+     "label": "Loss of control",
+     "delta": 2.8216057496353804,
+     "storyId": "8fnvqb5f5bol",
+     "headline": "LiveGeneBench: Evaluating Autonomous AI Agents on…"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 2.311630526015322,
+     "storyId": "148a4oui0b6m",
+     "headline": "🤖 Elon Musk has predicted that artificial intelligence could surpass human intelligence in almost every field by 2027. In a post on X on December 25, Musk said digital superintelligence could outperform almost all, or possibly all, humans across different areas"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.4344166328629213,
+     "storyId": "10adduu16sxg",
+     "headline": "CyberTofue's 72.9M Superintelligence-1 Posts 18.95% on GSM8K"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.2070085616426798,
+     "storyId": "kf5vxqukw8i0",
+     "headline": "Musk Sees Digital Superintelligence in 2027 as Altman Presses for Federal AI Oversight"
+    }
+   ],
+   "components": [
+    {
+     "label": "Loss of control",
+     "value": 6.2
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 6.1
+    },
+    {
+     "label": "Existential warnings",
+     "value": 1.2
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -1.1
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 10,
+   "scoredByAI": 0,
+   "computedAt": 1798416000000
+  }
  }
 ]

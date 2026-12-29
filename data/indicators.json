@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798437404551,
+ "updatedAt": 1798527297933,
  "anchors": {
   "replacement": {
    "index": 63,
@@ -16,19 +16,26 @@
      "value": 1.07,
      "index": 54,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-14"
+     "asOf": "2026-12-15"
     }
    ]
   },
   "extinction": {
-   "index": 32,
+   "index": 50,
    "parts": [
     {
      "label": "Pace of AI model releases",
      "value": 1.07,
      "index": 32,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-14"
+     "asOf": "2026-12-15"
+    },
+    {
+     "label": "Reported AI incidents",
+     "value": 5.61,
+     "index": 67,
+     "source": "AI Incident Database; 370 reports in the last 30 days vs 66 a month before",
+     "asOf": "2026-12-29"
     }
    ]
   }

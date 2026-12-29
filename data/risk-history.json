@@ -4668,5 +4668,186 @@
    "scoredByAI": 0,
    "computedAt": 1798416000000
   }
+ },
+ {
+  "date": "2026-12-29",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 62,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-15"
+     }
+    ]
+   },
+   "pressure": 27.1,
+   "relief": 6.1,
+   "drivers": [
+    {
+     "label": "Superhuman performance",
+     "delta": 3.7252840598868406,
+     "storyId": "18cmjd411fwy",
+     "headline": "Elon Musk warns digital superintelligence could outsmart almost all humans by 2027"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.477534727933235,
+     "storyId": "1jibhb5yn0mc",
+     "headline": "In 2027, AI agents will speak for both consumers and brands"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.305177997320895,
+     "storyId": "14y9ukh19zyy",
+     "headline": "The 'ARC-AGI-3' test, which assesses the problem-solving capabilities of AI agents, showed a score of only 0.5% in March, but it has skyrocketed to 99.9% with 'GPT-6 Astra.'"
+    },
+    {
+     "label": "Capability limits",
+     "delta": -3.100436180978721,
+     "storyId": "10c8e0pj8yu3",
+     "headline": "Was Claude's desktop app spying on your PC? Anthropic faces backlash over hidden device-checking module"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 2.447534941523443,
+     "storyId": "9spzsf1v5mli",
+     "headline": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 14.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 7.4
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 3.7
+    },
+    {
+     "label": "Capability limits",
+     "value": -3.1
+    },
+    {
+     "label": "Safety measures",
+     "value": -1.8
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.1
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -1.1
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -0.1
+    }
+   ],
+   "basedOn": 23,
+   "scoredByAI": 0,
+   "computedAt": 1798502400000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 43,
+   "level": "Guarded",
+   "raw": 43,
+   "news": 35,
+   "anchor": {
+    "index": 50,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-15"
+     },
+     {
+      "label": "Reported AI incidents",
+      "value": 5.61,
+      "index": 67,
+      "source": "AI Incident Database; 370 reports in the last 30 days vs 66 a month before",
+      "asOf": "2026-12-29"
+     }
+    ]
+   },
+   "pressure": 9.9,
+   "relief": 4.5,
+   "drivers": [
+    {
+     "label": "Safety testing",
+     "delta": -1.6877774750771624,
+     "storyId": "1im7dvugmt89",
+     "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show By Reuters"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.6830646303826864,
+     "storyId": "17luyg01gmmp",
+     "headline": "Oracle names Ilya Sutskever’s Safe Superintelligence among AI labs choosing its cloud"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -1.6316899610156286,
+     "storyId": "9spzsf1v5mli",
+     "headline": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.4901136239547361,
+     "storyId": "18cmjd411fwy",
+     "headline": "Elon Musk warns digital superintelligence could outsmart almost all humans by 2027"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.3220711989283578,
+     "storyId": "14y9ukh19zyy",
+     "headline": "The 'ARC-AGI-3' test, which assesses the problem-solving capabilities of AI agents, showed a score of only 0.5% in March, but it has skyrocketed to 99.9% with 'GPT-6 Astra.'"
+    }
+   ],
+   "components": [
+    {
+     "label": "AGI / ASI progress",
+     "value": 9.9
+    },
+    {
+     "label": "Safety testing",
+     "value": -1.7
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -1.7
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -1.1
+    }
+   ],
+   "basedOn": 15,
+   "scoredByAI": 0,
+   "computedAt": 1798502400000
+  }
  }
 ]

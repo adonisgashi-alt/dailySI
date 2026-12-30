@@ -4849,5 +4849,190 @@
    "scoredByAI": 0,
    "computedAt": 1798502400000
   }
+ },
+ {
+  "date": "2026-12-30",
+  "replacement": {
+   "meter": "replacement",
+   "index": 60,
+   "level": "Elevated",
+   "raw": 60,
+   "news": 57,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 54,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-16"
+     }
+    ]
+   },
+   "pressure": 20.5,
+   "relief": 8.9,
+   "drivers": [
+    {
+     "label": "Job creation & augmentation",
+     "delta": -3.0010750703216442,
+     "storyId": "15dbvaf1gw2v",
+     "headline": "Former White House AI Chief David Sacks Targets Anthropic as \"Most Dangerous Superintelligence Company,\" Calls for Washington Regulation"
+    },
+    {
+     "label": "Superhuman performance",
+     "delta": 2.413664631490184,
+     "storyId": "5bx3xr3wkck9",
+     "headline": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows"
+    },
+    {
+     "label": "Safety measures",
+     "delta": -2.1775101903510277,
+     "storyId": "lo36pwok7j5e",
+     "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
+    },
+    {
+     "label": "Physical automation",
+     "delta": 1.9051029887414788,
+     "storyId": "rhupd0izhsx4",
+     "headline": "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 1.9006101350575744,
+     "storyId": "877koy1ql5c7",
+     "headline": "Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 8.9
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 3.9
+    },
+    {
+     "label": "Physical automation",
+     "value": 3.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.7
+    },
+    {
+     "label": "Job creation & augmentation",
+     "value": -3
+    },
+    {
+     "label": "Safety measures",
+     "value": -2.2
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.9
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -1.8
+    }
+   ],
+   "basedOn": 21,
+   "scoredByAI": 0,
+   "computedAt": 1798588800000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 43,
+   "level": "Guarded",
+   "raw": 43,
+   "news": 36,
+   "anchor": {
+    "index": 51,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.07,
+      "index": 32,
+      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-16"
+     },
+     {
+      "label": "Reported AI incidents",
+      "value": 6,
+      "index": 69,
+      "source": "AI Incident Database; 390 reports in the last 30 days vs 65 a month before",
+      "asOf": "2026-12-30"
+     }
+    ]
+   },
+   "pressure": 11.4,
+   "relief": 6.1,
+   "drivers": [
+    {
+     "label": "Weapons capability",
+     "delta": 6.726930571235373,
+     "storyId": "pjb2o41xavzd",
+     "headline": "Google says hacker stole code of two widely available Gemini AI models in data breach"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -2.696322913173743,
+     "storyId": "kkrns91mm2a6",
+     "headline": "UK watchdog warns consumers against sharing bank logins with AI agents"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -2.1775101903510277,
+     "storyId": "lo36pwok7j5e",
+     "headline": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
+    },
+    {
+     "label": "Capability limits",
+     "delta": -1.1846108517882392,
+     "storyId": "1phqsa01dlc4",
+     "headline": "Entrust buys Israel's PlainID for an estimated $250M to secure AI agents"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 1.155946774965448,
+     "storyId": "1ju8sow18e64",
+     "headline": "2026 AI Trend Report: At AGI's Doorstep, How Will We Choose?"
+    }
+   ],
+   "components": [
+    {
+     "label": "Weapons capability",
+     "value": 6.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.7
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -2.7
+    },
+    {
+     "label": "Safety testing",
+     "value": -2.2
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.2
+    }
+   ],
+   "basedOn": 11,
+   "scoredByAI": 0,
+   "computedAt": 1798588800000
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798527297933,
+ "updatedAt": 1798610327020,
  "anchors": {
   "replacement": {
    "index": 63,
@@ -16,26 +16,26 @@
      "value": 1.07,
      "index": 54,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-15"
+     "asOf": "2026-12-16"
     }
    ]
   },
   "extinction": {
-   "index": 50,
+   "index": 51,
    "parts": [
     {
      "label": "Pace of AI model releases",
      "value": 1.07,
      "index": 32,
      "source": "Epoch AI notable models from companies; 63 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-15"
+     "asOf": "2026-12-16"
     },
     {
      "label": "Reported AI incidents",
-     "value": 5.61,
-     "index": 67,
-     "source": "AI Incident Database; 370 reports in the last 30 days vs 66 a month before",
-     "asOf": "2026-12-29"
+     "value": 6,
+     "index": 69,
+     "source": "AI Incident Database; 390 reports in the last 30 days vs 65 a month before",
+     "asOf": "2026-12-30"
     }
    ]
   }
@@ -548,6 +548,26 @@
   "be1227c4-5eac-5da0-8744-0e5dffecafe6": 1798243200000,
   "fb46d633-36ec-506e-a643-9510498f3b28": 1798243200000,
   "45354b2d-5b04-5e5c-be5e-6b42d47db4d9": 1798243200000,
-  "8e1a6168-dc23-5d28-ae3c-e7d543fd22ec": 1798243200000
+  "8e1a6168-dc23-5d28-ae3c-e7d543fd22ec": 1798243200000,
+  "8c435c0a-e7a3-5b17-956a-2a1fe0264338": 1798416000000,
+  "1c05eb1c-a082-5060-8f31-a88153d80ed7": 1798416000000,
+  "54a75bb1-3a05-5cd8-8642-0aecfcd8b066": 1798416000000,
+  "061c7da4-c6c7-5f55-917f-fd1c188d5e1a": 1798416000000,
+  "087e8ec8-644c-5649-b265-b2dd5171ab29": 1798416000000,
+  "f04cda9e-af34-556e-8abc-29867291bda7": 1798416000000,
+  "40d6e169-94b6-5567-bcbf-4c24f75444ca": 1798416000000,
+  "f609c695-a897-508c-8990-fcee2740eb65": 1798416000000,
+  "d460ca62-8888-59cb-8070-f3a87d06fa98": 1798416000000,
+  "e00d2c25-dacc-5d99-b498-add520cbfe39": 1798416000000,
+  "bbf4651a-1eec-5641-abcc-ccb7d57bf93d": 1798416000000,
+  "f32292ac-5b71-5fac-960e-240cdb16fba7": 1798416000000,
+  "55ae30d5-ae37-53a7-b9ee-6cd6a4382ede": 1798416000000,
+  "f5a06d27-0282-56cd-b4f1-0437f32c2a5e": 1798416000000,
+  "0bd0902a-808d-5f3d-8bfd-6ef2dfaece83": 1798416000000,
+  "f52ae179-f2ac-5bc0-9a00-6c5bf11c09ef": 1798416000000,
+  "4acb8385-ddc1-5be7-85d6-f11f513d2ca6": 1798416000000,
+  "54a13739-715f-5a50-ab66-53bdefdbaa58": 1798416000000,
+  "d421fd80-0645-5643-9f7e-a8ee789c11f5": 1798416000000,
+  "e92b10a3-bef7-5d43-9b47-65053c3e8eaf": 1798416000000
  }
 }

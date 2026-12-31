@@ -5034,5 +5034,194 @@
    "scoredByAI": 0,
    "computedAt": 1798588800000
   }
+ },
+ {
+  "date": "2026-12-31",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 62,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 55,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-17"
+     }
+    ]
+   },
+   "pressure": 38.2,
+   "relief": 12.4,
+   "drivers": [
+    {
+     "label": "Automation",
+     "delta": 6.415930789900908,
+     "storyId": "3e0ennxqzncf",
+     "headline": "Microsoft AI Chief Predicts Superintelligence by End of 2027, White-Collar Task Automation Milestone in August"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 4.812888772924361,
+     "storyId": "10m33pp1f7nz",
+     "headline": "South Korea lets public call centre staff hang up on AI agents"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 4.411109998088942,
+     "storyId": "1j3vkq1ictpk",
+     "headline": "XPeng Says Its IRON Humanoid Robot Could Out-Earn Its Cars Within Four Years"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -4.071522870265028,
+     "storyId": "1rbmzziqb2qc",
+     "headline": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei Will Face Congress Together in Historic AI Safety Hearing"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 3.3392252051231575,
+     "storyId": "7m44d81xdli2",
+     "headline": "Recursive superintelligence promises a revolution. Will it outstrip human intervention?"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 10.6
+    },
+    {
+     "label": "Automation",
+     "value": 9
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -8.7
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 6.2
+    },
+    {
+     "label": "Physical automation",
+     "value": 4
+    },
+    {
+     "label": "Self-improvement",
+     "value": 3.3
+    },
+    {
+     "label": "Capability limits",
+     "value": -3.1
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 2.5
+    }
+   ],
+   "basedOn": 24,
+   "scoredByAI": 0,
+   "computedAt": 1798675200000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 45,
+   "level": "Elevated",
+   "raw": 45,
+   "news": 39,
+   "anchor": {
+    "index": 51,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 33,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-17"
+     },
+     {
+      "label": "Reported AI incidents",
+      "value": 6,
+      "index": 69,
+      "source": "AI Incident Database; 390 reports in the last 30 days vs 65 a month before",
+      "asOf": "2026-12-31"
+     }
+    ]
+   },
+   "pressure": 22.8,
+   "relief": 11.7,
+   "drivers": [
+    {
+     "label": "Weapons capability",
+     "delta": 7.160870632988268,
+     "storyId": "pjb2o41xavzd",
+     "headline": "Google says hacker stole Gemini 4 AI code in Christmas intrusion"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 6.616664997133413,
+     "storyId": "1j3vkq1ictpk",
+     "headline": "XPeng Says Its IRON Humanoid Robot Could Out-Earn Its Cars Within Four Years"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -4.071522870265028,
+     "storyId": "1rbmzziqb2qc",
+     "headline": "Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei Will Face Congress Together in Historic AI Safety Hearing"
+    },
+    {
+     "label": "Self-improvement",
+     "delta": 3.3392252051231575,
+     "storyId": "7m44d81xdli2",
+     "headline": "Recursive superintelligence promises a revolution. Will it outstrip human intervention?"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -3.291475600611971,
+     "storyId": "1ohs83boiuag",
+     "headline": "Sherrill AI Safety Framework Adopted by Governors"
+    }
+   ],
+   "components": [
+    {
+     "label": "Weapons capability",
+     "value": 13.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.6
+    },
+    {
+     "label": "Capability limits",
+     "value": -4.3
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -4.1
+    },
+    {
+     "label": "Safety testing",
+     "value": -3.3
+    },
+    {
+     "label": "Self-improvement",
+     "value": 3.3
+    }
+   ],
+   "basedOn": 12,
+   "scoredByAI": 0,
+   "computedAt": 1798675200000
+  }
  }
 ]

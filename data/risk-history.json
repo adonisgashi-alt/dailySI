@@ -5223,5 +5223,194 @@
    "scoredByAI": 0,
    "computedAt": 1798675200000
   }
+ },
+ {
+  "date": "2027-01-01",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 61,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 55,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-18"
+     }
+    ]
+   },
+   "pressure": 33.8,
+   "relief": 11.7,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 4.291337286936034,
+     "storyId": "1i8yiwj1rsxm",
+     "headline": "Key facts: Arm plans standards expansion; $800M claims disputed; AGI CPU expected fiscal Q4 2027"
+    },
+    {
+     "label": "Automation",
+     "delta": 3.5499252436937634,
+     "storyId": "3e0ennxqzncf",
+     "headline": "Microsoft AI Chief Predicts Superintelligence by End of 2027, White-Collar Task Automation Milestone in August"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.3008359912260166,
+     "storyId": "1h10ygb16c0a",
+     "headline": "Entrust acquires PlainID to build enterprise trust layer for AI agents"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -3.2935869574248375,
+     "storyId": "1ohs83boiuag",
+     "headline": "Governor Sherrill Announces Joint Effort on AI Safety with Other Governors"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -3.093144982808215,
+     "storyId": "6npc798wz669",
+     "headline": "Musk, Altman, Zuckerberg, Others to Face US Congress Over AI Regulation"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 22.7
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -10.9
+    },
+    {
+     "label": "Automation",
+     "value": 3.5
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 2.8
+    },
+    {
+     "label": "Superhuman performance",
+     "value": 2.8
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.7
+    },
+    {
+     "label": "Worker pushback",
+     "value": -0.8
+    },
+    {
+     "label": "Capability releases",
+     "value": 0.2
+    }
+   ],
+   "basedOn": 24,
+   "scoredByAI": 0,
+   "computedAt": 1798761600000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 48,
+   "level": "Elevated",
+   "raw": 48,
+   "news": 44,
+   "anchor": {
+    "index": 52,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 33,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-18"
+     },
+     {
+      "label": "Reported AI incidents",
+      "value": 6.64,
+      "index": 71,
+      "source": "AI Incident Database; 402 reports in the last 30 days vs 60.5 a month before",
+      "asOf": "2027-01-01"
+     }
+    ]
+   },
+   "pressure": 25.3,
+   "relief": 8.4,
+   "drivers": [
+    {
+     "label": "Weapons capability",
+     "delta": 5.761970556655054,
+     "storyId": "uzickk1gm84y",
+     "headline": "Google says hacker stole Gemini 4 AI code in Christmas intrusion"
+    },
+    {
+     "label": "Safety testing",
+     "delta": -3.2935869574248375,
+     "storyId": "1ohs83boiuag",
+     "headline": "Governor Sherrill Announces Joint Effort on AI Safety with Other Governors"
+    },
+    {
+     "label": "Regulation & compute governance",
+     "delta": -3.093144982808215,
+     "storyId": "6npc798wz669",
+     "headline": "Musk, Altman, Zuckerberg, Others to Face US Congress Over AI Regulation"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 2.8388003543084483,
+     "storyId": "1qrkv231oicp",
+     "headline": "Superintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoft’s Suleyman"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 2.5755140890424832,
+     "storyId": "240td01aovlg",
+     "headline": "Anthropic blocks attempted cyberattack following Google AI code theft"
+    }
+   ],
+   "components": [
+    {
+     "label": "Weapons capability",
+     "value": 16.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 5.9
+    },
+    {
+     "label": "Safety testing",
+     "value": -3.3
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -3.1
+    },
+    {
+     "label": "Loss of control",
+     "value": 2.6
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -2
+    }
+   ],
+   "basedOn": 14,
+   "scoredByAI": 0,
+   "computedAt": 1798761600000
+  }
  }
 ]

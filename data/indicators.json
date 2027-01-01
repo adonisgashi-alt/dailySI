@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798696771701,
+ "updatedAt": 1798784977785,
  "anchors": {
   "replacement": {
    "index": 63,
@@ -16,26 +16,26 @@
      "value": 1.11,
      "index": 55,
      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-17"
+     "asOf": "2026-12-18"
     }
    ]
   },
   "extinction": {
-   "index": 51,
+   "index": 52,
    "parts": [
     {
      "label": "Pace of AI model releases",
      "value": 1.11,
      "index": 33,
      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
-     "asOf": "2026-12-17"
+     "asOf": "2026-12-18"
     },
     {
      "label": "Reported AI incidents",
-     "value": 6,
-     "index": 69,
-     "source": "AI Incident Database; 390 reports in the last 30 days vs 65 a month before",
-     "asOf": "2026-12-31"
+     "value": 6.64,
+     "index": 71,
+     "source": "AI Incident Database; 402 reports in the last 30 days vs 60.5 a month before",
+     "asOf": "2027-01-01"
     }
    ]
   }
@@ -568,6 +568,18 @@
   "4acb8385-ddc1-5be7-85d6-f11f513d2ca6": 1798416000000,
   "54a13739-715f-5a50-ab66-53bdefdbaa58": 1798416000000,
   "d421fd80-0645-5643-9f7e-a8ee789c11f5": 1798416000000,
-  "e92b10a3-bef7-5d43-9b47-65053c3e8eaf": 1798416000000
+  "e92b10a3-bef7-5d43-9b47-65053c3e8eaf": 1798416000000,
+  "23be149c-cd67-549f-8426-d5282cdfd9b4": 1798675200000,
+  "b3836b7c-37c4-5d50-bc37-645211f5e9ee": 1798675200000,
+  "02e778dc-206f-58ae-a399-c329cdfd4b2a": 1798675200000,
+  "3d4cfa93-e490-59ed-8c18-a5885e4a2ede": 1798675200000,
+  "67736f21-7de0-5418-9441-18af4f0959c2": 1798675200000,
+  "983b4094-900b-54e4-97cf-370f22f3b8df": 1798675200000,
+  "189acd70-0617-58ea-8982-a35dda163cf3": 1798675200000,
+  "5ab42bdd-0fb0-533c-ad08-ec65be2eefe1": 1798588800000,
+  "872f8b95-0316-5094-8f25-b15882120993": 1798588800000,
+  "28e71c38-0ad7-5cfb-afb6-35021f83feb7": 1798588800000,
+  "e63dcf99-1fd5-5a74-b915-3e021ea68b65": 1798588800000,
+  "5e3ed89c-8f00-5031-90b6-2a37d55f719b": 1798588800000
  }
 }

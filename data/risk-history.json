@@ -5412,5 +5412,178 @@
    "scoredByAI": 0,
    "computedAt": 1798761600000
   }
+ },
+ {
+  "date": "2027-01-02",
+  "replacement": {
+   "meter": "replacement",
+   "index": 62,
+   "level": "High",
+   "raw": 62,
+   "news": 62,
+   "anchor": {
+    "index": 63,
+    "parts": [
+     {
+      "label": "Job postings in AI-exposed work",
+      "value": 0.838,
+      "index": 71,
+      "source": "Indeed Hiring Lab via FRED; software, customer service and admin postings vs all postings, Feb 2020 = 1",
+      "asOf": "2026-12-11"
+     },
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 55,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-19"
+     }
+    ]
+   },
+   "pressure": 34.8,
+   "relief": 9.5,
+   "drivers": [
+    {
+     "label": "Autonomous agents",
+     "delta": 4.647202665574366,
+     "storyId": "pbqq1311kcvo",
+     "headline": "South Korea to fund frontier AI company with 4.6 trillion won, 33,000 GPUs"
+    },
+    {
+     "label": "Regulation & oversight",
+     "delta": -4.134416346207885,
+     "storyId": "t3y12a1urw0p",
+     "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.6301008973304003,
+     "storyId": "f8qtnbj0mjdp",
+     "headline": "Key facts: Arm plans standards expansion; $800M claims disputed; AGI CPU expected fiscal Q4 2027"
+    },
+    {
+     "label": "Autonomous agents",
+     "delta": 3.0905904938772126,
+     "storyId": "b7qszq1h463j",
+     "headline": "Faribault wants a shutdown plan for data centers. AI agents need one, too"
+    },
+    {
+     "label": "AGI / ASI progress",
+     "delta": 2.9846135875137154,
+     "storyId": "ucuxd5iuo0nb",
+     "headline": "Superintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoft’s Suleyman"
+    }
+   ],
+   "components": [
+    {
+     "label": "Autonomous agents",
+     "value": 27.7
+    },
+    {
+     "label": "Regulation & oversight",
+     "value": -7.8
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 4.4
+    },
+    {
+     "label": "Capability limits",
+     "value": -1.7
+    },
+    {
+     "label": "Capability releases",
+     "value": 1.6
+    },
+    {
+     "label": "Physical automation",
+     "value": 1.2
+    }
+   ],
+   "basedOn": 24,
+   "scoredByAI": 0,
+   "computedAt": 1798848000000
+  },
+  "extinction": {
+   "meter": "extinction",
+   "index": 47,
+   "level": "Elevated",
+   "raw": 47,
+   "news": 43,
+   "anchor": {
+    "index": 50,
+    "parts": [
+     {
+      "label": "Pace of AI model releases",
+      "value": 1.11,
+      "index": 33,
+      "source": "Epoch AI notable models from companies; 65 in the last 180 days vs 119 in the year before",
+      "asOf": "2026-12-19"
+     },
+     {
+      "label": "Reported AI incidents",
+      "value": 5.27,
+      "index": 66,
+      "source": "AI Incident Database; 424 reports in the last 30 days vs 80.5 a month before",
+      "asOf": "2027-01-02"
+     }
+    ]
+   },
+   "pressure": 14.6,
+   "relief": 4.5,
+   "drivers": [
+    {
+     "label": "Weapons capability",
+     "delta": 4.476920381270573,
+     "storyId": "ucuxd5iuo0nb",
+     "headline": "Superintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoft’s Suleyman"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 3.165454424081993,
+     "storyId": "pihngc1gaf7x",
+     "headline": "Google’s Gemini AI code breach is being investigated by the FBI"
+    },
+    {
+     "label": "Pauses & kill switches",
+     "delta": -2.0603936625848083,
+     "storyId": "b7qszq1h463j",
+     "headline": "Faribault wants a shutdown plan for data centers. AI agents need one, too"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 1.680412215278396,
+     "storyId": "1buzvmasxwdv",
+     "headline": "What’s stopping AI agents from conquering the point of sale?"
+    },
+    {
+     "label": "Weapons capability",
+     "delta": 1.5510065366975927,
+     "storyId": "ufcef512hlfz",
+     "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+    }
+   ],
+   "components": [
+    {
+     "label": "Weapons capability",
+     "value": 10.9
+    },
+    {
+     "label": "AGI / ASI progress",
+     "value": 3.7
+    },
+    {
+     "label": "Regulation & compute governance",
+     "value": -2.4
+    },
+    {
+     "label": "Pauses & kill switches",
+     "value": -2.1
+    }
+   ],
+   "basedOn": 10,
+   "scoredByAI": 0,
+   "computedAt": 1798848000000
+  }
  }
 ]
